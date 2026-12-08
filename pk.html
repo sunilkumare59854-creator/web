@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova - Modern Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d1b;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #0d1427;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #6c8cff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #6c8cff;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: radial-gradient(circle, #192d62, #080d1b 70%);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 70px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #6c8cff;
+}
+
+.hero p {
+    color: #b9c3dc;
+    font-size: 18px;
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 32px;
+    background: #5578ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #3456d8;
+    transform: translateY(-4px);
+}
+
+section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #b9c3dc;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: #141e36;
+    padding: 35px 25px;
+    border: 1px solid #27385e;
+    border-radius: 18px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #6c8cff;
+}
+
+.card h3 {
+    color: #6c8cff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #b9c3dc;
+    line-height: 1.6;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 15px;
+    margin: 10px auto;
+    display: block;
+    border: 1px solid #34466f;
+    border-radius: 10px;
+    background: #141e36;
+    color: white;
+    outline: none;
+}
+
+.contact textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.contact button {
+    border: none;
+    cursor: pointer;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #0d1427;
+    color: #9ba9c9;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NOVA.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Build Your <span>Dream</span> Website</h1>
+    <p>
+        Welcome to NOVA. We create beautiful digital
+        experiences with modern technology and creativity.
+    </p>
+    <a href="#services" class="btn">Explore More →</a>
+</div>
+
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+        We believe in innovation, creativity and quality.
+        Our mission is to create amazing digital experiences
+        that help businesses grow online.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+
+    <div class="services">
+        <div class="card">
+            <h3>🌐 Web Design</h3>
+            <p>Beautiful and modern website designs.</p>
+        </div>
+
+        <div class="card">
+            <h3>💻 Development</h3>
+            <p>Fast, responsive and powerful websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>📱 Mobile Friendly</h3>
+            <p>Perfect experience on every device.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <form onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button class="btn" type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 NOVA. All Rights Reserved.
+</footer>
+
+<script>
+function sendMessage(event) {
+    event.preventDefault();
+    alert("Thank you! Your message form is ready.");
+}
+</script>
+
+</body>
+</html>
